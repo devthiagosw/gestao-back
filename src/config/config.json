@@ -1,0 +1,29 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "docker",
+    "database": "gestao",
+    "host": "localhost",
+    "port": 5432,
+    "dialect": "postgres",
+    "jwtSecret": "dev-secret"
+  },
+  "test": {
+    "username": "postgres",
+    "password": "docker",
+    "database": "gestao_test",
+    "host": "localhost",
+    "port": 5432,
+    "dialect": "postgres",
+    "jwtSecret": "test-secret"
+  },
+  "production": {
+    "username": "teste",
+    "password": "teste123",
+    "database": "gestao",
+    "host": "10.0.3.197",
+    "port": 5432,
+    "dialect": "postgres",
+    "jwtSecret": "prod-secret-from-env"
+  }
+}
